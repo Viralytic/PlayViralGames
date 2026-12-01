@@ -1,0 +1,10 @@
+{
+  "name": "playviralgames",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev -w @pvg/portal",
+    "build": "npm run build -w @pvg/portal",
+    "lint": "npm run lint -w @pvg/portal"
+  }
+}
