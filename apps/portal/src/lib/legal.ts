@@ -6,5 +6,5 @@ export const LEGAL = {
   controller: "[Şirket unvanı]",
   address: "[Şirket adresi]",
   contactEmail: "[iletisim@alanadi.com]",
-  updatedAt: "1 Aralık 2026",
+  updatedAt: "2 Aralık 2026",
 };

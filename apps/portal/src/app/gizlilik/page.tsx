@@ -20,10 +20,18 @@ export default function PrivacyPage() {
           Sitenin güvenli ve hızlı çalışması için barındırma sağlayıcımızın tuttuğu teknik kayıtlar
           (IP adresi, tarayıcı türü, istek zamanı).
         </li>
+        <li>
+          Siteyi geliştirmek için anonim ziyaret istatistikleri (görüntülenen sayfa, yönlendiren
+          site, ülke, cihaz ve tarayıcı türü). Bu istatistikler Vercel Web Analytics ile toplanır;
+          sizi kişisel olarak tanımlamaz ve sayfalar arasında takip etmez.
+        </li>
       </ul>
 
       <h2>Çerezler</h2>
-      <p>Bu sayfa şu an reklam veya takip amaçlı çerez kullanmamaktadır.</p>
+      <p>
+        Bu site reklam veya takip amaçlı çerez kullanmamaktadır. Ziyaret istatistikleri çerez
+        kullanılmadan toplanır.
+      </p>
 
       <h2>Bilgilerin kullanımı</h2>
       <p>
